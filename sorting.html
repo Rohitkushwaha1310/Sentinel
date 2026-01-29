@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Visualizations - Sorting Algorithms</title>
+
+<!--css-->
+<link rel="stylesheet" href="css/normalize.css">
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/viz.css">
+<link rel="stylesheet" href="css/sorting.css">
+<link rel="stylesheet" href="css/dark-mode.css">
+
+<!--js-->
+<script src="js/external/jquery-1.10.2.js"></script>
+<script src="js/external/jquery-ui.js"></script>
+<script src="js/external/d3.v3.js"></script>
+<script type="module" src="js/ModuleLoader.js"></script>
+<script src="js/viz.js"></script>
+<script src="js/common.js"></script>
+<script src="js/actions/sorting_actions.js"></script>
+
+<!--fonts-->
+<link href="fonts/silkscreen/stylesheet.css" rel='stylesheet' type='text/css'>
+<link href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' rel='stylesheet' type='text/css'>
+<link href='https://fonts.googleapis.com/css?family=Poppins:700,800,900&display=swap' rel='stylesheet'>
+
+</head>
+
+<body>
+
+<div id="top-bar">
+	<a id="home" href="index.html">Sentinel</a>
+    <span id="title">
+    	<a class="selected-viz">Sorting Algorithms</a>
+    </span>
+    <div id="mode-menu">
+    	<div id="mode-button">Exploration Mode<img src="img/arrow_white.png" alt="Mode"/></div>
+        <div id="other-modes">
+            <a href="#">Tutorial Mode</a>
+        </div>
+    </div>
+</div>
+    
+    <div id="viz"></div>
+    
+    <div id="current-action" class="panel"><p></p></div>
+    
+    <div id="actions" class="panel">
+		<p id="bubble-sort">Bubble Sort</p>
+		<p id="selection-sort">Selection Sort</p>
+		<p id="insertion-sort">Insertion Sort</p>
+		<p id="merge-sort">Merge Sort</p>
+		<p id="quick-sort">Quick Sort</p>
+		<p id="heap-sort">Heap Sort</p>
+    </div>
+    <div id="actions-hide" class="panel-hide"><img src="img/arrow_white_right.png" title="show/hide actions panel"/></div>
+    <div id="actions-extras">
+    <!--put all the extra action pullouts (input) and error messages here-->
+    	<div id="bubble-sort-input"><input type="text" id="bubble-input" autocomplete="off" value="5,2,8,1,9,3,7,4,6" placeholder="Enter numbers separated by commas"/></div>
+        <div id="bubble-sort-go" class="execAction" onclick="bubbleSort()"><p>GO</p></div>
+        <div id="bubble-sort-sample" class="execAction" onclick="bubbleSortSample()"><p>Random</p></div>
+        <div id="bubble-sort-err" class="err"></div>
+        
+        <div id="selection-sort-input"><input type="text" id="selection-input" autocomplete="off" value="5,2,8,1,9,3,7,4,6" placeholder="Enter numbers separated by commas"/></div>
+        <div id="selection-sort-go" class="execAction" onclick="selectionSort()"><p>GO</p></div>
+        <div id="selection-sort-sample" class="execAction" onclick="selectionSortSample()"><p>Random</p></div>
+        <div id="selection-sort-err" class="err"></div>
+        
+        <div id="insertion-sort-input"><input type="text" id="insertion-input" autocomplete="off" value="5,2,8,1,9,3,7,4,6" placeholder="Enter numbers separated by commas"/></div>
+        <div id="insertion-sort-go" class="execAction" onclick="insertionSort()"><p>GO</p></div>
+        <div id="insertion-sort-sample" class="execAction" onclick="insertionSortSample()"><p>Random</p></div>
+        <div id="insertion-sort-err" class="err"></div>
+        
+        <div id="merge-sort-input"><input type="text" id="merge-input" autocomplete="off" value="5,2,8,1,9,3,7,4,6" placeholder="Enter numbers separated by commas"/></div>
+        <div id="merge-sort-go" class="execAction" onclick="mergeSort()"><p>GO</p></div>
+        <div id="merge-sort-sample" class="execAction" onclick="mergeSortSample()"><p>Random</p></div>
+        <div id="merge-sort-err" class="err"></div>
+        
+        <div id="quick-sort-input"><input type="text" id="quick-input" autocomplete="off" value="5,2,8,1,9,3,7,4,6" placeholder="Enter numbers separated by commas"/></div>
+        <div id="quick-sort-go" class="execAction" onclick="quickSort()"><p>GO</p></div>
+        <div id="quick-sort-sample" class="execAction" onclick="quickSortSample()"><p>Random</p></div>
+        <div id="quick-sort-err" class="err"></div>
+        
+        <div id="heap-sort-input"><input type="text" id="heap-sort-input" autocomplete="off" value="5,2,8,1,9,3,7,4,6" placeholder="Enter numbers separated by commas"/></div>
+        <div id="heap-sort-go" class="execAction" onclick="heapSort()"><p>GO</p></div>
+        <div id="heap-sort-sample" class="execAction" onclick="heapSortSample()"><p>Random</p></div>
+        <div id="heap-sort-err" class="err"></div>
+    </div>
+    
+    <div id="status" class="panel"><p></p></div>
+    <div id="status-hide" class="panel-hide"><img src="img/arrow_white_right.png" title="show/hide status panel"/></div>
+    
+    <div id="codetrace" class="panel">
+    	<p id="code1" style="padding-top: 10px;"></p>
+        <p id="code2"></p>
+        <p id="code3"></p>
+		<p id="code4"></p>
+		<p id="code5"></p>
+		<p id="code6"></p>
+		<p id="code7" style="padding-bottom: 10px;"></p>
+    </div>
+    <div id="codetrace-hide" class="panel-hide"><img src="img/arrow_white_right.png" title="show/hide codetrace panel"/></div>
+    
+<div id="left-bar"></div>
+<div id="right-bar"></div>
+<!-- Bottom bar and overlay popups -->
+<div id="bottom-bar">
+	<a id="trigger-about">About</a>
+    <a id="trigger-team">Team</a>
+    <a id="trigger-keyboard">Keyboard Shortcuts</a>
+</div>
+
+</body>
+</html>

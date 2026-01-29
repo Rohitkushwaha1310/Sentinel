@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0f172a">
+
+<title>Sentinel | Algorithm & Data Structure Visualizer</title>
+
+<meta name="description" content="Sentinel is an interactive platform to explore and understand data structures and algorithms through step-by-step visualizations.">
+<meta name="author" content="Rohit Kushwaha">
+
+<!-- CSS -->
+<link rel="stylesheet" href="css/normalize.css">
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/dark-mode.css">
+
+<!-- JS -->
+<script src="js/external/jquery-1.10.2.js"></script>
+<script type="module" src="js/ModuleLoader.js"></script>
+<script src="js/home.js"></script>
+<script src="js/common.js"></script>
+
+<!-- Fonts -->
+<link href="fonts/silkscreen/stylesheet.css" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Segoe+UI:400,500,600,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Poppins:700,800,900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Top Navigation -->
+<header id="top-bar">
+	<a id="home" href="index.html">
+        Sentinel
+    </a>
+</header>
+
+<!-- Hero Section -->
+<main>
+	<div class="hero-section">
+		<h1>Sentinel</h1>
+		<h2>Guarding the logic of data structures & algorithms</h2>
+	</div>
+
+	<!-- Search and Filters -->
+	<div class="search-container">
+		<form id="searchbar">
+			<input id="search" type="text" autocomplete="off" placeholder="Search visualizations...">
+			<button id="show-filters" type="button" title="Show / hide filters">
+				<img src="img/arrow_white.png" alt="filters">
+			</button>
+		</form>
+
+		<div id="active-tags"></div>
+		<div id="emptySearchMsg">No matching visualizations found.</div>
+
+		<div id="filters-and-lines">
+			<div class="line"></div>
+			<div id="filters"></div>
+			<div class="line"></div>
+		</div>
+	</div>
+
+	<!-- Main Content -->
+	<div id="main">
+		<ul id="list">
+
+			<li class="viz" id="sorting">
+				<div class="li-wrapper">
+					<a class="thumbnail" href="sorting.html">
+						<img src="img/sorting.gif" alt="Sorting Algorithms">
+						<img class="static" src="img/sorting.jpg" alt="Sorting">
+					</a>
+					<div class="info">
+						<h3><a href="sorting.html">Sorting Algorithms</a></h3>
+						<p style="color: #cbd5e1; font-size: 12px; margin-top: 5px;">Bubble, Selection, Insertion, Merge, Quick, Heap Sort</p>
+						<div class="indv-viz-filters"></div>
+					</div>
+				</div>
+			</li>
+
+			<li class="viz" id="bst">
+				<div class="li-wrapper">
+					<a class="thumbnail" href="bst.html">
+						<img src="img/bst.gif" alt="BST Animation">
+						<img class="static" src="img/bst.jpg" alt="BST">
+					</a>
+					<div class="info">
+						<h3><a href="bst.html">Binary Search Tree & AVL Tree</a></h3>
+						<div class="indv-viz-filters"></div>
+					</div>
+				</div>
+			</li>
+
+			<li class="viz" id="heap">
+				<div class="li-wrapper">
+					<a class="thumbnail" href="heap.html">
+						<img src="img/heap.gif" alt="Heap Animation">
+						<img class="static" src="img/heap.jpg" alt="Heap">
+					</a>
+					<div class="info">
+						<h3><a href="heap.html">Binary Heap</a></h3>
+						<div class="indv-viz-filters"></div>
+					</div>
+				</div>
+			</li>
+
+			<li class="viz" id="union">
+				<div class="li-wrapper">
+					<a class="thumbnail" href="ufds.html">
+						<img src="img/union.gif" alt="Union Find Animation">
+						<img class="static" src="img/union.jpg" alt="Union Find">
+					</a>
+					<div class="info">
+						<h3><a href="ufds.html">Union Find (Disjoint Set)</a></h3>
+						<div class="indv-viz-filters"></div>
+					</div>
+				</div>
+			</li>
+
+			<li class="viz" id="linked">
+				<div class="li-wrapper">
+					<a class="thumbnail">
+						<img src="img/list.gif" alt="Linked Structures">
+						<img class="static" src="img/list.jpg" alt="Linked Structures">
+					</a>
+					<div class="info">
+						<h3><a href="">Linked List, Stack & Queue</a></h3>
+						<div class="indv-viz-filters"></div>
+					</div>
+				</div>
+			</li>
+
+			<li class="viz" id="bitmask">
+				<div class="li-wrapper">
+					<a class="thumbnail" href="bitmask.html">
+						<img src="img/bitmask.gif" alt="Bitmask">
+						<img class="static" src="img/bitmask.jpg" alt="Bitmask">
+					</a>
+					<div class="info">
+						<h3><a href="bitmask.html">Bitmask Techniques</a></h3>
+						<div class="indv-viz-filters"></div>
+					</div>
+				</div>
+			</li>
+
+			<li class="viz" id="graphs">
+				<div class="li-wrapper">
+					<a class="thumbnail">
+						<img src="img/graphs.gif" alt="Graphs">
+						<img class="static" src="img/graphs.jpg" alt="Graphs">
+					</a>
+					<div class="info">
+						<h3><a href="">Graph Algorithms</a></h3>
+						<div class="indv-viz-filters"></div>
+					</div>
+				</div>
+			</li>
+
+		</ul>
+	</div>
+</main>
+
+<!-- Footer -->
+<footer id="bottom-bar">
+	<a id="trigger-about">About</a>
+	<a id="trigger-team">Team</a>
+	<a id="trigger-terms">Terms</a>
+</footer>

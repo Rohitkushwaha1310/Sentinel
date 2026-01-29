@@ -1,0 +1,306 @@
+/* Dark Mode Enhancement - Additional refinements for better readability and contrast */
+
+/* Override any remaining light mode colors */
+body, html {
+	background-color: #0f172a !important;
+	color: #f1f5f9 !important;
+}
+
+/* Input fields dark mode */
+input[type="text"],
+input[type="number"],
+input[type="search"],
+input[type="email"],
+input[type="password"],
+textarea,
+select {
+	background-color: #1e293b !important;
+	color: #f1f5f9 !important;
+	border-color: #334155 !important;
+}
+
+input::placeholder {
+	color: #cbd5e1 !important;
+}
+
+/* Scrollbar styling for dark mode */
+::-webkit-scrollbar {
+	width: 8px;
+	height: 8px;
+}
+
+::-webkit-scrollbar-track {
+	background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+	background: #7c3aed;
+	border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background: #a78bfa;
+}
+
+/* Selection highlighting */
+::selection {
+	background-color: #7c3aed;
+	color: #f1f5f9;
+}
+
+::-moz-selection {
+	background-color: #7c3aed;
+	color: #f1f5f9;
+}
+
+/* Link colors */
+a {
+	color: #14b8a6;
+	transition: all 0.3s ease;
+}
+
+a:hover {
+	color: #2dd4bf;
+}
+
+/* SVG dark mode */
+svg {
+	color-scheme: dark;
+}
+
+/* Button hover states */
+button {
+	background-color: #7c3aed;
+	color: #f1f5f9;
+	border: 1px solid #6d28d9;
+}
+
+button:hover {
+	background-color: #a78bfa;
+	border-color: #7c3aed;
+}
+
+button:active {
+	background-color: #6d28d9;
+}
+
+/* Focus states for accessibility */
+:focus-visible {
+	outline: 2px solid #7c3aed;
+	outline-offset: 2px;
+}
+
+/* D3 chart dark mode adjustments */
+.axis line, .axis path {
+	stroke: #334155;
+	color: #cbd5e1;
+}
+
+.axis text {
+	fill: #cbd5e1;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, sans-serif;
+}
+
+.grid-line {
+	stroke: #334155;
+	stroke-opacity: 0.3;
+}
+
+/* Chart backgrounds */
+rect[fill="white"] {
+	fill: #1e293b !important;
+}
+
+rect[fill="#ffffff"] {
+	fill: #1e293b !important;
+}
+
+rect[fill="black"] {
+	fill: #0f172a !important;
+}
+
+/* Text in visualizations */
+text {
+	fill: #000000;
+}
+
+/* Links in dark mode */
+text > tspan {
+	fill: #000000;
+}
+
+/* Improve contrast for readability */
+.text-primary {
+	color: #f1f5f9 !important;
+}
+
+.text-secondary {
+	color: #cbd5e1 !important;
+}
+
+.bg-dark {
+	background-color: #0f172a !important;
+}
+
+.bg-surface {
+	background-color: #1e293b !important;
+}
+
+/* Code highlighting for dark mode */
+code, pre {
+	background-color: #1e293b;
+	color: #14b8a6;
+	border: 1px solid #334155;
+}
+
+pre {
+	padding: 12px;
+	border-radius: 6px;
+	overflow-x: auto;
+}
+
+/* Tables dark mode */
+table {
+	border-collapse: collapse;
+}
+
+th {
+	background-color: #334155;
+	color: #f1f5f9;
+	border: 1px solid #1e293b;
+	padding: 8px;
+}
+
+td {
+	border: 1px solid #334155;
+	padding: 8px;
+	color: #cbd5e1;
+}
+
+tr:hover {
+	background-color: #1e293b;
+}
+
+/* Modal/Dialog dark mode */
+.modal, .dialog {
+	background-color: #1e293b;
+	color: #f1f5f9;
+	border: 1px solid #334155;
+}
+
+.modal-header {
+	background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+	color: white;
+	border-bottom: 1px solid #334155;
+}
+
+.modal-close {
+	color: #cbd5e1;
+	transition: all 0.3s ease;
+}
+
+.modal-close:hover {
+	color: #f1f5f9;
+	transform: scale(1.2);
+}
+
+/* Ensure proper contrast for all text */
+h1, h2, h3, h4, h5, h6 {
+	color: #f1f5f9;
+}
+
+p {
+	color: #cbd5e1;
+}
+
+/* Badge/Tag styling */
+.badge, .tag {
+	background: linear-gradient(135deg, #7c3aed, #a78bfa);
+	color: white;
+	padding: 4px 8px;
+	border-radius: 4px;
+	font-size: 12px;
+}
+
+/* Alert/Notification colors */
+.alert {
+	border-radius: 6px;
+	padding: 12px;
+	border: 1px solid;
+}
+
+.alert-info {
+	background-color: rgba(20, 184, 166, 0.1);
+	border-color: #14b8a6;
+	color: #2dd4bf;
+}
+
+.alert-success {
+	background-color: rgba(34, 197, 94, 0.1);
+	border-color: #22c55e;
+	color: #86efac;
+}
+
+.alert-warning {
+	background-color: rgba(234, 179, 8, 0.1);
+	border-color: #eab308;
+	color: #facc15;
+}
+
+.alert-error {
+	background-color: rgba(239, 68, 68, 0.1);
+	border-color: #ef4444;
+	color: #fca5a5;
+}
+
+/* Ensure form elements look good */
+form {
+	color: #f1f5f9;
+}
+
+label {
+	color: #cbd5e1;
+}
+
+/* List styling */
+ul, ol {
+	color: #cbd5e1;
+}
+
+li {
+	color: #cbd5e1;
+}
+
+/* Blockquote styling */
+blockquote {
+	border-left: 4px solid #7c3aed;
+	padding-left: 12px;
+	color: #cbd5e1;
+	font-style: italic;
+}
+
+/* HR styling */
+hr {
+	border-color: #334155;
+	background-color: #334155;
+}
+
+/* Ensure sufficient contrast on all backgrounds */
+@media (prefers-color-scheme: dark) {
+	body {
+		background-color: #0f172a;
+		color: #f1f5f9;
+	}
+}
+
+/* Transition for smooth dark mode experience */
+* {
+	transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Disable transition during resize */
+@media (prefers-reduced-motion: reduce) {
+	* {
+		transition: none !important;
+	}
+}

@@ -1,0 +1,366 @@
+@charset "utf-8";
+
+/* Dark Mode Design System */
+:root {
+	--primary-color: #7c3aed;
+	--primary-dark: #6d28d9;
+	--primary-light: #a78bfa;
+	--secondary-color: #ec4899;
+	--accent-color: #14b8a6;
+	--background: #0f172a;
+	--surface: #1e293b;
+	--surface-light: #334155;
+	--text-primary: #f1f5f9;
+	--text-secondary: #cbd5e1;
+	--border-color: #334155;
+	--shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+	--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+	--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+	--radius-sm: 6px;
+	--radius-md: 12px;
+	--radius-lg: 16px;
+	--transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Action Pullouts - Modern Cards */
+#find-min, #find-max {
+	position: fixed;
+	background: var(--surface);
+	color: var(--text-primary);
+	overflow: hidden;
+	border: 1px solid var(--border-color);
+	border-radius: var(--radius-md);
+	box-shadow: var(--shadow-lg);
+	transition: var(--transition);
+	display: flex;
+	align-items: center;
+}
+
+#find-min {
+	bottom: 146px;
+	left: 196px;
+	width: 0px;
+}
+
+#find-max {
+	bottom: 146px;
+	left: 264px;
+	width: 0px;
+}
+
+#find-min p, #find-max p {
+	padding: 10px 14px;
+	font-weight: 500;
+	white-space: normal;
+	word-wrap: break-word;
+	overflow-wrap: break-word;
+	color: var(--primary-color);
+}
+
+#search-input {
+	position: fixed;
+	bottom: 146px;
+	left: 336px;
+	background: var(--surface);
+	width: 0px;
+	overflow: hidden;
+	border: 1px solid var(--border-color);
+	border-radius: var(--radius-md);
+	box-shadow: var(--shadow-lg);
+	transition: var(--transition);
+}
+	#search-input input {
+		width: 100%;
+		background: transparent;
+		color: var(--text-primary);
+		padding: 10px 12px;
+		border: none;
+		font-size: 14px;
+		font-family: inherit;
+	}
+	
+	#search-input input::placeholder {
+		color: var(--text-secondary);
+	}
+	
+	#search-input input:focus {
+		outline: none;
+	}
+	
+	#search-go {
+		position: fixed;
+		bottom: 146px;
+		left: 368px;
+		width: 0px;
+		background: var(--primary-color);
+		color: white;
+		overflow: hidden;
+		border-radius: var(--radius-md);
+		box-shadow: var(--shadow-lg);
+		transition: var(--transition);
+	}
+	#search-go p {
+		padding: 10px 12px;
+		font-weight: 600;
+		cursor: pointer;
+		white-space: normal;
+		word-wrap: break-word;
+		overflow-wrap: break-word;
+	}
+
+#insert-input {
+	position: fixed;
+	bottom: 119px;
+	left: 196px;
+	background: var(--surface);
+	width: 0px;
+	overflow: hidden;
+	border: 1px solid var(--border-color);
+	border-radius: var(--radius-md);
+	box-shadow: var(--shadow-lg);
+	transition: var(--transition);
+}
+	#insert-input input {
+		width: 100%;
+		background: transparent;
+		color: var(--text-primary);
+		padding: 10px 12px;
+		border: none;
+		font-size: 14px;
+		font-family: inherit;
+	}
+	
+	#insert-input input::placeholder {
+		color: var(--text-secondary);
+	}
+	
+	#insert-input input:focus {
+		outline: none;
+	}
+	
+	#insert-go {
+		position: fixed;
+		bottom: 119px;
+		left: 328px;
+		width: 0px;
+		background: var(--primary-color);
+		color: white;
+		overflow: hidden;
+		border-radius: var(--radius-md);
+		box-shadow: var(--shadow-lg);
+		transition: var(--transition);
+	}
+	#insert-go p {
+		padding: 10px 12px;
+		font-weight: 600;
+		cursor: pointer;
+		white-space: normal;
+		word-wrap: break-word;
+		overflow-wrap: break-word;
+	}
+
+#remove-input {
+	position: fixed;
+	bottom: 92px;
+	left: 196px;
+	background: var(--surface);
+	width: 0px;
+	overflow: hidden;
+	border: 1px solid var(--border-color);
+	border-radius: var(--radius-md);
+	box-shadow: var(--shadow-lg);
+	transition: var(--transition);
+}
+	#remove-input input {
+		width: 100%;
+		background: transparent;
+		color: var(--text-primary);
+		padding: 10px 12px;
+		border: none;
+		font-size: 14px;
+		font-family: inherit;
+	}
+	
+	#remove-input input::placeholder {
+		color: var(--text-secondary);
+	}
+	
+	#remove-input input:focus {
+		outline: none;
+	}
+	
+	#remove-go {
+		position: fixed;
+		bottom: 92px;
+		left: 328px;
+		width: 0px;
+		background: var(--primary-color);
+		color: white;
+		overflow: hidden;
+		border-radius: var(--radius-md);
+		box-shadow: var(--shadow-lg);
+		transition: var(--transition);
+	}
+	#remove-go p {
+		padding: 10px 12px;
+		font-weight: 600;
+		cursor: pointer;
+		white-space: normal;
+		word-wrap: break-word;
+		overflow-wrap: break-word;
+	}
+
+#search-err, #insert-err, #remove-err, #inorder-err {
+	position: fixed;
+	color: var(--secondary-color);
+	font-weight: 600;
+	background: var(--surface);
+	padding: 8px 12px;
+	border-radius: var(--radius-md);
+	border: 1px solid var(--border-color);
+	box-shadow: var(--shadow-md);
+	font-size: 12px;
+	z-index: 1000;
+}
+
+#search-err {
+	bottom: 165px;
+	left: 336px;
+}
+
+#insert-err {
+	bottom: 138px;
+	left: 196px;
+}
+
+#remove-err {
+	bottom: 111px;
+	left: 196px;
+}
+
+#inorder-err {
+	bottom: 138px;
+	left: 70px;
+}
+
+.err:not(:empty) {
+	animation: slideIn 0.3s ease-out;
+}
+		color: white;
+		overflow: hidden;
+	}
+		#remove-go p {
+			padding: 5px 8px;
+		}
+		
+/*all action pullout (error) stuff here*/
+.err {
+	position: fixed;
+	color: red;
+}
+#search-err { /* currently unused*/
+	bottom: 146px;
+	left: 272px;
+	padding: 5px 0px;
+}
+#insert-err {
+	bottom: 119px;
+	left: 372px;
+	padding: 5px 0px;
+}
+#remove-err { /* currently unused*/
+	bottom: 92px;
+	left: 372px;
+	padding: 5px 0px;
+}
+#inorder-err { /* currently unused*/
+	bottom: 60px;
+	left: 201px;
+	padding: 8px 0px 7px;
+}
+
+/*all tutorial stuff here*/
+#bst-tutorial-1 {
+	top: 60px;
+	left: 60px;
+	width: 250px;
+}
+#bst-tutorial-2 {
+	top: 60px;
+	left: 220px;
+	width: 230px;
+}
+	#bst-tutorial-2:before {
+		bottom: 100%;
+		left: 50%;
+		border-bottom-color: black;
+		margin-left: -10px;
+	}
+#bst-tutorial-3 {
+	bottom: 200px;
+	left: 60px;
+	width: 220px;
+}
+	#bst-tutorial-3:before {
+		top: 100%;
+		left: 20%;
+		border-top-color: black;
+		margin-left: -10px;
+	}
+#bst-tutorial-4 {
+	top: 300px;
+	left: 50%;
+	width: 200px;
+	margin-left: -110px;
+}
+	#bst-tutorial-4:before {
+		bottom: 100%;
+		left: 50%;
+		border-bottom-color: black;
+		margin-left: -10px;
+	}
+#bst-tutorial-5 {
+	bottom: 335px;
+	right: 150px;
+	width: 200px;
+}
+	#bst-tutorial-5:before {
+		top: 100%;
+		left: 20%;
+		border-top-color: black;
+		margin-left: -10px;
+	}
+#bst-tutorial-6 {
+	bottom: 275px;
+	right: 170px;
+	width: 180px;
+}
+	#bst-tutorial-6:before {
+		top: 100%;
+		left: 20%;
+		border-top-color: black;
+		margin-left: -10px;
+	}
+#bst-tutorial-7 {
+	bottom: 70px;
+	left: 50%;
+	width: 220px;
+	margin-left: -120px;
+}
+	#bst-tutorial-7:before {
+		top: 100%;
+		left: 50%;
+		border-top-color: black;
+		margin-left: -10px;
+	}
+#bst-tutorial-8 {
+	top: 70px;
+	right: 60px;
+	width: 150px;
+}
+	#bst-tutorial-8:before {
+		bottom: 100%;
+		left: 50%;
+		border-bottom-color: black;
+		margin-left: -10px;
+	}
